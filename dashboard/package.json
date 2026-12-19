@@ -1,0 +1,21 @@
+{
+  "name": "cityflow-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/sync-results.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "prebuild": "node scripts/sync-results.mjs",
+    "build": "vite build --base ./",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
