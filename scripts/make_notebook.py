@@ -44,7 +44,7 @@ def build_notebook():
         nbf.v4.new_markdown_cell("""# CityFlow
 
 Urban traffic simulation, signal optimization and dynamic routing  
-Parallel and Distributed Computing · Azan Ali
+Parallel and Distributed Computing · Muhammad Zeyyan
 
 1. In Kaggle, set **Accelerator** to an NVIDIA GPU. A **T4** is preferred when offered.
 2. Allow Internet for setup if the session needs Open MPI or Plotly.

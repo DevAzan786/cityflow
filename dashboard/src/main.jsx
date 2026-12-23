@@ -55,7 +55,7 @@ function Sidebar({ page, open, setOpen, hardware }) {
           <div><strong>Kaggle run</strong><span>{hardware?.profile === 'full' ? 'Full profile' : (hardware?.profile || 'Loading export')}</span></div>
           <i className="status-dot" />
         </div>
-        <div className="workspace-owner"><span className="avatar">AA</span><div><strong>Azan Ali</strong><small>Project workspace</small></div></div>
+        <div className="workspace-owner"><span className="avatar">AA</span><div><strong>Muhammad Zeyyan</strong><small>Project workspace</small></div></div>
       </div>
     </aside>
   </>

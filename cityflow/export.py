@@ -87,7 +87,7 @@ def generate_report(output, hardware, checks, traffic, benchmarks):
     environment = table(["Field", "Value"], [[key, value] for key, value in hardware.items()])
     verification = table(["Check", "Result", "Evidence"],
                          [[row["check"], row["status"], row["detail"]] for row in checks])
-    html = page("CityFlow project report", "Parallel and Distributed Computing · Azan Ali",
+    html = page("CityFlow project report", "Parallel and Distributed Computing · Muhammad Zeyyan",
         f"""<section><h2>Project and dataset</h2>
         <p>CityFlow is an offline prototype for traffic movement, signal timing and congestion-aware
         routing. This run used <strong>{escape(hardware['dataset'])}</strong> data.</p>
@@ -182,7 +182,7 @@ def generate_presentation(output, hardware, traffic, benchmarks):
     <button onclick="move(1)">Next</button></nav>
     """
     (Path(output) / "presentation.html").write_text(
-        page("CityFlow", "Urban traffic simulation, signal optimization and dynamic routing · Azan Ali",
+        page("CityFlow", "Urban traffic simulation, signal optimization and dynamic routing · Muhammad Zeyyan",
              content, css, script), encoding="utf-8")
 
 
